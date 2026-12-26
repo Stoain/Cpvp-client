@@ -21,8 +21,8 @@ build config are complete.
 | Java | 21 |
 
 ## Build
-1. Install JDK 21 and Gradle (or generate the wrapper from the Fabric template page for 1.21.11 and copy `gradlew*` + `gradle/` here).
-2. `gradle build` (or `./gradlew build`)
+1. Install JDK 21.
+2. `./gradlew build`
 3. Jar: `build/libs/crystalclient-1.0.0.jar`
 
 ## Install / launch
