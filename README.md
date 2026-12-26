@@ -16,8 +16,8 @@ build config are complete.
 | Minecraft | 1.21.11 (last obfuscated release) |
 | Mappings | Yarn `1.21.11+build.4` (Yarn ends at 1.21.11) |
 | Loom plugin | `net.fabricmc.fabric-loom-remap` (obfuscated versions) |
-| Fabric API | `0.141.1+1.21.11` |
-| Loader | `0.18.1` (check latest) |
+| Fabric API | `0.141.7+1.21.11` |
+| Loader | `0.20.1` (check latest) |
 | Java | 21 |
 
 ## Build
